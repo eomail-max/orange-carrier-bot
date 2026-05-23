@@ -1,0 +1,1 @@
+worker: ./install_playwright.sh && python main.py

@@ -1,0 +1,6 @@
+ORANGE_CARRIER_EMAIL = "amenulislam035@gmail.com"
+ORANGE_CARRIER_PASSWORD = "Amen2211@"
+TELEGRAM_BOT_TOKEN = "8613822945:AAGtShJ5WA7__1ssoueE8BQUiv0rjCFTCJs"
+
+# Core prefix vectors for generation
+CORE_PREFIX_VECTORS = [441, 442, 880, 966]
